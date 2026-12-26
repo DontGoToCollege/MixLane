@@ -120,7 +120,7 @@ public partial class MainWindow : Window
         S.Save();
     }
 
-    void UpdateTitle() => Title = $"MixLane — {(_project.FilePath != null ? Path.GetFileNameWithoutExtension(_project.FilePath) : _project.Name)}{(_dirty ? " *" : "")}";
+    void UpdateTitle() => Title = $"MixLane {typeof(App).Assembly.GetName().Version!.ToString(3)} — {(_project.FilePath != null ? Path.GetFileNameWithoutExtension(_project.FilePath) : _project.Name)}{(_dirty ? " *" : "")}";
     void MarkDirty() { _dirty = true; UpdateTitle(); }
 
     // ---------- undo ----------

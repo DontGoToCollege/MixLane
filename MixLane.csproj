@@ -12,7 +12,7 @@
     <AssemblyName>MixLane</AssemblyName>
     <RootNamespace>MixLane</RootNamespace>
     <Product>MixLane</Product>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Company>-</Company>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
